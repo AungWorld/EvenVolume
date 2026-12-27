@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ev_bg">#0B111A</color>
+    <color name="ev_text">#F4F7FB</color>
+    <color name="ev_text_secondary">#A8B6C8</color>
+    <color name="ev_text_muted">#7B8CA3</color>
+    <color name="ev_accent">#6FCBFF</color>
+    <color name="ev_ok">#86E8B6</color>
+    <color name="ev_warn">#FFC062</color>
+    <color name="ev_warn_text">#FFE3B8</color>
+    <color name="ev_error">#FF9B9B</color>
+</resources>

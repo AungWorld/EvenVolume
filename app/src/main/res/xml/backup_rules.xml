@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EvenVolume keeps only on/off + level; nothing needs to be backed up or restored. -->
+<full-backup-content>
+    <exclude domain="sharedpref" path="." />
+</full-backup-content>

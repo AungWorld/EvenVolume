@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EvenVolume</string>
+    <string name="tagline">Steady loudness for everything playing on this TV</string>
+
+    <!-- Header status pill -->
+    <string name="status_starting">Starting…</string>
+    <string name="status_global">Active · All apps</string>
+    <string name="status_per_app">Active · Per-app</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_not_supported">Not supported</string>
+
+    <!-- On/Off card -->
+    <string name="section_level">LISTENING LEVEL</string>
+    <string name="toggle_label">PROCESSING</string>
+    <string name="toggle_on">On</string>
+    <string name="toggle_off">Off</string>
+    <string name="toggle_hint_on">Press OK to pause</string>
+    <string name="toggle_hint_off">Press OK to turn on</string>
+    <string name="toggle_unavailable">Unavailable</string>
+    <string name="toggle_content_description">Audio processing is %1$s. %2$s</string>
+
+    <!-- Presets -->
+    <string name="preset_light_title">Light</string>
+    <string name="preset_light_summary">Gentle smoothing</string>
+    <string name="preset_light_detail">Evens out the loudest moments a little and gives quiet speech a small lift. Good for news and everyday TV.</string>
+
+    <string name="preset_medium_title">Medium</string>
+    <string name="preset_medium_summary">Balanced default</string>
+    <string name="preset_medium_detail">Loud scenes come down and quiet dialogue comes up. A comfortable all-round setting for movies and shows.</string>
+
+    <string name="preset_night_title">Night</string>
+    <string name="preset_night_summary">Strongest calm</string>
+    <string name="preset_night_detail">Holds back explosions, music and adverts the most, and lifts whispers the most. Best for late-night viewing.</string>
+
+    <string name="preset_selected">● SELECTED</string>
+    <string name="preset_content_description">%1$s level, %2$s</string>
+
+    <!-- How it is working card -->
+    <string name="section_method">HOW IT\'S WORKING</string>
+    <string name="method_starting_title">Starting audio processing…</string>
+    <string name="method_starting_detail">The background service is starting up and attaching the audio effect.</string>
+
+    <string name="method_global_title">Global output · all apps</string>
+    <string name="method_global_detail">One system-wide effect is attached to the TV\'s main audio mixer (session 0). Every app that plays through the TV\'s normal audio path is smoothed at once, and level changes apply immediately.</string>
+    <string name="method_global_detail_paused">Processing is paused. Press OK on the On/Off card to start evening out volume again. The global effect stays attached to the TV\'s main mixer (session 0).</string>
+
+    <string name="method_per_app_active_title">Per-app sessions · %1$d active</string>
+    <string name="method_per_app_active_detail">This TV did not allow a system-wide effect, so EvenVolume attached directly to the apps that announced an audio session: %1$s. Apps that do not announce sessions, such as some streaming or bitstream players, may not be processed in this mode.</string>
+
+    <string name="method_per_app_waiting_title">Per-app mode · waiting for an app</string>
+    <string name="method_per_app_waiting_detail">This TV did not allow a system-wide effect (session 0). EvenVolume is listening for apps to announce their own audio session — start a video or music app with the remote and it will appear here. Apps that never announce a session cannot be processed in this fallback mode.</string>
+    <string name="method_per_app_failures">(%1$d recent announcement(s) could not be attached.)</string>
+    <string name="unknown_app">Unknown app</string>
+
+    <!-- Output warnings -->
+    <string name="output_missing_message">No audio output is detected right now. Connect or enable the TV speakers, soundbar or receiver; playback will be processed again as soon as an output is available.</string>
+    <string name="output_digital_message">Current sound output: %1$s. If this output is set to bitstream / passthrough (Dolby Digital, Dolby Atmos, DTS), that sound bypasses Android\'s mixer and EvenVolume cannot process it. In the TV\'s sound settings, set Digital Audio Out / audio format to PCM (or turn off Dolby/DTS bitstream) so EvenVolume can even out the volume.</string>
+
+    <string name="footer_help">Remote: D-pad to move · OK to select · Back leaves this screen (EvenVolume keeps running in the background).</string>
+
+    <!-- Notification -->
+    <string name="notification_channel_name">EvenVolume status</string>
+    <string name="notification_channel_description">Shows whether EvenVolume is running and which method is active.</string>
+    <string name="notification_starting">Starting…</string>
+
+    <!-- Unsupported states -->
+    <string name="unsupported_android_title">Android 9 or newer is required</string>
+    <string name="unsupported_android_message">This TV is running Android %1$s (API %2$d). EvenVolume uses Android\'s DynamicsProcessing audio effect, which was added in Android 9 (API 28). The app stays installed and will work after a TV software update to Android 9 or newer.</string>
+
+    <string name="unsupported_effect_title">This TV doesn\'t offer DynamicsProcessing</string>
+    <string name="unsupported_effect_message">Android on this TV does not list the DynamicsProcessing audio effect, so EvenVolume cannot process sound here. This can happen on older or heavily customized TV firmware. The TV\'s own sound settings may offer a night mode or dynamic volume option instead.</string>
+
+    <string name="unsupported_blocked_title">Audio processing is blocked on this TV</string>
+    <string name="unsupported_blocked_message">EvenVolume could neither attach to the TV\'s main audio output nor listen for per-app audio sessions. The TV firmware may block third-party audio effects for this app. Try restarting the TV; if it still fails, the TV\'s own sound settings may offer a night mode or dialogue enhancer instead.</string>
+</resources>
