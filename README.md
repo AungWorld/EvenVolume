@@ -1,5 +1,9 @@
 # EvenVolume
 
+[![Latest release](https://img.shields.io/github/v/release/AungWorld/EvenVolume?color=2ea043&label=release)](https://github.com/AungWorld/EvenVolume/releases/latest)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+[![Android 9+](https://img.shields.io/badge/Android-9%2B%20(API%2028%2B)-3ddc84.svg?logo=android&logoColor=white)](#6-limitations-caveats-and-troubleshooting)
+
 **EvenVolume keeps your TV's volume steady.** It turns down explosions, loud music and adverts,
 lifts quiet dialogue a little and catches sudden peaks with a limiter — no remote needed, and
 without changing the TV's volume setting.
@@ -24,8 +28,9 @@ It is a small, dependency-free **Android TV / Google TV** app built on Android's
 Tested on **Android 14** (Google TV emulator and a **Philips 65PUT7129/98** with built-in
 speakers).
 
-**Download:** [`dist/EvenVolume-1.0.1.apk`](dist/EvenVolume-1.0.1.apk) (ready to sideload), or see the
-repository's **Releases** page.
+**Download:** [`EvenVolume-1.0.1.apk`](https://github.com/AungWorld/EvenVolume/releases/download/v1.0.1/EvenVolume-1.0.1.apk)
+from the [latest release](https://github.com/AungWorld/EvenVolume/releases/latest), or use the copy in
+[`dist/`](dist/EvenVolume-1.0.1.apk).
 
 ## Screenshots
 
